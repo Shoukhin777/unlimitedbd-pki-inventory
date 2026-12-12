@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-pki-inventory",
+  "title": "UnlimitedBD PKI Inventory",
+  "summary": "Inspect explicitly supplied public X.509 certificates using OpenSSL, then evaluate expiry against an operator-selected observation date.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json",
+    "inputs": "Certificate expiry records or local public certificate files and a trusted OpenSSL executable.",
+    "outputs": "Days remaining, fingerprint and expiry warning state.",
+    "limitations": "Reads public PEM certificates only; no private key inspection, certificate generation, CA trust verification or certificate renewal. Expiry alone is not identity validation."
+  },
+  "source_files": [
+    "core.py",
+    "tool.py",
+    "example.json"
+  ],
+  "test_files": [
+    "test_core.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "pki",
+    "x509",
+    "tls",
+    "openssl",
+    "certificate-monitoring",
+    "python",
+    "open-source",
+    "unlimitedbd-labs",
+    "automation"
+  ],
+  "hashtags": [
+    "#Pki",
+    "#X509",
+    "#Tls",
+    "#Openssl",
+    "#CertificateMonitoring",
+    "#Python",
+    "#OpenSource",
+    "#UnlimitedbdLabs",
+    "#Automation"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "discovery_text": "Inspect explicitly supplied public X.509 certificates using OpenSSL, then evaluate expiry against an operator-selected observation date. Inputs: Certificate expiry records or local public certificate files and a trusted OpenSSL executable. Outputs: Days remaining, fingerprint and expiry warning state. Limits: Reads public PEM certificates only; no private key inspection, certificate generation, CA trust verification or certificate renewal. Expiry alone is not identity validation.",
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not execution authorization."
+}

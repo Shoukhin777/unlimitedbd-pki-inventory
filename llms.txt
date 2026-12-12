@@ -1,0 +1,18 @@
+# UnlimitedBD PKI Inventory
+
+> Inspect explicitly supplied public X.509 certificates using OpenSSL, then evaluate expiry against an operator-selected observation date.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Certificate expiry records or local public certificate files and a trusted OpenSSL executable.
+
+Outputs: Days remaining, fingerprint and expiry warning state.
+
+Limits: Reads public PEM certificates only; no private key inspection, certificate generation, CA trust verification or certificate renewal. Expiry alone is not identity validation.
